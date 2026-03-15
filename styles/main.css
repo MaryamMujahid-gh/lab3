@@ -1,0 +1,85 @@
+/* BASIC SELECTORS */
+
+p{
+color: blue;
+}
+
+.highlight{
+color: red;
+}
+
+#special{
+color: green;
+}
+
+*{
+font-family: Arial;
+}
+
+li{
+margin:10px;
+}
+
+/* ATTRIBUTE SELECTORS */
+
+input[type="text"]{
+border:2px solid blue;
+}
+
+input[type="email"]{
+border:2px solid red;
+}
+
+a[href]{
+color: purple;
+}
+
+/* COMBINATORS */
+
+ul li{
+color: orange;
+}
+
+body > h1{
+text-align:center;
+}
+
+p + p{
+font-style: italic;
+}
+
+h1 ~ p{
+background: lightgray;
+}
+
+/* PSEUDO CLASSES */
+
+a:hover{
+color:red;
+}
+
+li:first-child{
+color:green;
+}
+
+li:last-child{
+color:blue;
+}
+
+input:focus{
+background:lightyellow;
+}
+
+p:nth-child(2){
+font-weight:bold;
+}
+
+/* PSEUDO ELEMENTS */
+
+p::first-letter{
+font-size:30px;
+}
+
+p::first-line{
+color:purple;
+}

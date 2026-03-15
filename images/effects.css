@@ -1,0 +1,25 @@
+img{
+width:200px;
+margin:20px;
+transition:0.5s;
+}
+
+.round{
+border-radius:20px;
+}
+
+.circle{
+border-radius:50%;
+}
+
+.shadow{
+box-shadow:5px 5px 15px gray;
+}
+
+.filter{
+filter:grayscale(100%);
+}
+
+img:hover{
+transform:scale(1.2);
+}
